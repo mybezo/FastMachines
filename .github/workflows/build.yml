@@ -33,6 +33,19 @@ jobs:
       - name: Build with Gradle
         run: ./gradlew build --stacktrace
 
+      # build only makes the plain jar: shadowJar bundles and relocates the libraries (guizhanlib, libby, bstats)
+      # into the jar, which is the jar a server needs
+      - name: Build the shaded jar
+        run: ./gradlew shadowJar --stacktrace
+
+      - name: Check that the libraries are bundled
+        run: |
+          ls -l build/libs
+          unzip -l build/libs/*.jar | tail -1
+          echo "bundled library classes: $(unzip -l build/libs/*.jar | grep -c 'fastmachines/libs/')"
+          unzip -l build/libs/*.jar | grep -q 'fastmachines/libs/guizhanlib/' || { echo "the guizhanlib classes are missing in the jar"; exit 1; }
+          unzip -l build/libs/*.jar | grep -q 'fastmachines/libs/libby/' || { echo "the libby classes are missing in the jar"; exit 1; }
+
       - name: Upload build artifact
         if: success()
         uses: actions/upload-artifact@v4
