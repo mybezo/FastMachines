@@ -22,7 +22,7 @@ abstract class BedrockFastMachine(
     itemStack: SlimefunItemStack,
     recipeType: RecipeType,
     recipe: Array<out ItemStack?>,
-    energyCapacity: Int = 1024,
+    energyCapacity: Int = 4096,
     energyConsumption: Int = 8,
 ) : BaseFastMachine(itemGroup, itemStack, recipeType, recipe, energyCapacity, energyConsumption) {
 

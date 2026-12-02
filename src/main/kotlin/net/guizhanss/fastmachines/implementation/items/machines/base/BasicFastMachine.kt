@@ -13,4 +13,4 @@ abstract class BasicFastMachine(
     itemStack: SlimefunItemStack,
     recipeType: RecipeType,
     recipe: Array<out ItemStack?>,
-) : BaseFastMachine(itemGroup, itemStack, recipeType, recipe, 1024, 8)
+) : BaseFastMachine(itemGroup, itemStack, recipeType, recipe, 4096, 8)
