@@ -33,12 +33,6 @@ jobs:
       - name: Build with Gradle
         run: ./gradlew build --stacktrace
 
-      - name: DIAG class hashes (temporary)
-        run: |
-          j=$(ls -S build/libs/*.jar | head -1); echo "JAR: $j"; ls -l build/libs
-          d=$(mktemp -d); (cd "$d" && unzip -q "$GITHUB_WORKSPACE/$j")
-          (cd "$d" && find . -name '*.class' | sort | while read -r f; do c="${f#./}"; c="${c%.class}"; echo "HASH $(javap -c -p -cp . "${c//\//.}" 2>/dev/null | sha1sum | cut -c1-12) $c"; done)
-
       - name: Upload build artifact
         if: success()
         uses: actions/upload-artifact@v4
