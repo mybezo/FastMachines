@@ -9,15 +9,19 @@ Credit: Final_Root
 
 ## Download
 
+Download the latest build from the [Actions tab](https://github.com/mybezo/FastMachines/actions/workflows/build.yml):
+open a run and download the **FastMachines** artifact. It works with the
+[mybezo Slimefun edition](https://github.com/mybezo/Slimefun4-Gugu).
+
 
 ## Supported plugins
 
 - [SlimefunTranslation](https://github.com/ybw0014/SlimefunTranslation): per player localization.
 - [InfinityExpansion](https://github.com/Mooy1/InfinityExpansion): extra fast machines for Infinity Expansion.
 - [SlimeFrame](https://github.com/VoperAD/SlimeFrame): extra fast machines for SlimeFrame.
-- [InfinityExpansion2](https://github.com/ybw0014/InfinityExpansion2): extra fast machines for Infinity Expansion 2.
-- [Supreme](https://github.com/SlimefunGuguProject/Supreme): extra fast machines for Supreme.
-- [Networks-Exp](https://github.com/lijinhong11/Networks-Exp): Network/Network Expansion support and extra fast machines.
+- [InfinityExpansion2](https://github.com/mybezo/InfinityExpansion2): extra fast machines for Infinity Expansion 2.
+- [Supreme](https://github.com/mybezo/Supreme): extra fast machines for Supreme.
+- [Networks Expansion](https://github.com/mybezo/NetworksExp-GuGuFork): Network/Network Expansion support and extra fast machines.
 
 ## Thanks
 

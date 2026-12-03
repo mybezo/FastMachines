@@ -9,15 +9,18 @@
 
 ## 下载
 
+最新构建可在 [Actions 页面](https://github.com/mybezo/FastMachines/actions/workflows/build.yml) 下载：打开一次运行记录，下载 **FastMachines** 构件。
+它适用于 [mybezo 版 Slimefun](https://github.com/mybezo/Slimefun4-Gugu)。
+
 
 ## 支持的插件
 
 - [SlimefunTranslation](https://github.com/ybw0014/SlimefunTranslation): 为每位玩家显示不同的语言。
 - [InfinityExpansion](https://github.com/Mooy1/InfinityExpansion): 为无尽贪婪提供额外的快捷机器。
 - [SlimeFrame](https://github.com/VoperAD/SlimeFrame): 为粘液战甲提供额外的快捷机器。
-- [InfinityExpansion2](https://github.com/ybw0014/InfinityExpansion2): 为无尽贪婪2提供额外的快捷机器。
-- [Supreme](https://github.com/SlimefunGuguProject/Supreme): 为 Supreme 提供额外的快捷机器。
-- [Networks-Exp](https://github.com/lijinhong11/Networks-Exp): 网络/Network Expansion 支持及额外的快捷机器。
+- [InfinityExpansion2](https://github.com/mybezo/InfinityExpansion2): 为无尽贪婪2提供额外的快捷机器。
+- [Supreme](https://github.com/mybezo/Supreme): 为 Supreme 提供额外的快捷机器。
+- [Networks Expansion](https://github.com/mybezo/NetworksExp-GuGuFork): 网络/Network Expansion 支持及额外的快捷机器。
 
 ## 感谢
 
