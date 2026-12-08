@@ -72,6 +72,11 @@ tasks.shadowJar {
     archiveBaseName = "SF_FastMachines"
 }
 
+// the plain jar gets the same name, so the shaded jar replaces it as before
+tasks.jar {
+    archiveBaseName = "SF_FastMachines"
+}
+
 bukkit {
     main = "$mainPackage.FastMachines"
     apiVersion = "1.18"
