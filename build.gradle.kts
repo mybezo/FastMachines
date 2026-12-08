@@ -69,6 +69,7 @@ tasks.shadowJar {
     doRelocate("io.papermc.lib", "paperlib")
     minimize()
     archiveClassifier = ""
+    archiveBaseName = "SF_FastMachines"
 }
 
 bukkit {
