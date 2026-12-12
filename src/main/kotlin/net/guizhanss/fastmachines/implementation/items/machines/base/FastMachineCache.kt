@@ -28,6 +28,19 @@ class FastMachineCache(
     private var selectedRecipe: Recipe? = null
 
     init {
+        // A vanilla shift-click merges into any similar stack of the menu, including the recipe preview items,
+        // and Slimefun does not check where it goes. Move the item into the input slots by hand instead.
+        menu.addPlayerInventoryClickHandler { p, slot, item, action ->
+            if (!action.isShiftClicked || item == null || item.type.isAir) {
+                return@addPlayerInventoryClickHandler true
+            }
+            try {
+                p.inventory.setItem(slot, menu.pushItem(item.clone(), *machine.craftInputSlots))
+            } catch (_: IllegalStateException) {
+                // the menu is locked right now, leave the item where it is
+            }
+            false
+        }
         menu.addMenuClickHandler(BaseFastMachine.SCROLL_UP_SLOT) { _, _, _, _ ->
             page--
             needUpdateMenu = true
